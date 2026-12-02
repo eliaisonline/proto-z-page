@@ -5,7 +5,14 @@
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>webapp</title>
-    <script type="module" crossorigin src="./assets/index-ByKbYxyK.js"></script>
+    <script type="module">
+      // Demo persona: on a first visit with no saved entries, load the scenario before the app starts.
+      try {
+        const { seedIfFirstVisit } = await import('../demo-data.js');
+        await seedIfFirstVisit();
+      } catch (e) { console.warn('demo scenario skipped', e); }
+      await import('./assets/index-ByKbYxyK.js');
+    </script>
     <link rel="stylesheet" crossorigin href="./assets/index-2Q7NHDTg.css">
   </head>
   <body>
