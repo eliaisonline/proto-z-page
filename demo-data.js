@@ -40,7 +40,7 @@ export async function replace(events, threads) {
 }
 
 // ---------- the scenario ----------
-// d = days ago, t = clock time. v: 1 positive, 0 not sure, -1 tense.
+// d = days ago, t = clock time. v: 1 pleasant, 0 not sure, -1 unpleasant.
 // close = the evening close: delay in hours, confirmed valence, weight 1-5.
 // later = notes added afterwards from the thread page.
 export const SCENARIO = [
